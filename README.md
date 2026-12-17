@@ -38,9 +38,29 @@
   <img src="https://img.shields.io/badge/HTML5-Structure-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-Style-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-Scripting-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-Typed-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-Frontend-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/.NET_MAUI-Mobile-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Scripts-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-Editor-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
   <img src="https://img.shields.io/badge/Visual_Studio-IDE-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
 </div>
+
+<br/>
+
+<div align="center">
+  <h3>🗺️ Quests concluídas (Projetos em destaque)</h3>
+</div>
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [app-pdv](https://github.com/Kaio-Matias/app-pdv) | App de campo para registrar a execução no ponto de venda | React Native, Expo, Supabase |
+| [Foto](https://github.com/Kaio-Matias/Foto) | Site de portfólio para fotógrafo | ASP.NET Core Razor Pages |
+| [CameraEstudoNetMaui](https://github.com/Kaio-Matias/CameraEstudoNetMaui) | Estudo de câmera multiplataforma | .NET MAUI |
+| [neatacadistasite](https://github.com/Kaio-Matias/neatacadistasite) | Site institucional de distribuidora | HTML, CSS, Bootstrap |
+| [vera-bolsas-wordpress](https://github.com/Kaio-Matias/vera-bolsas-wordpress) | Loja virtual com tema próprio | WordPress, WooCommerce, PHP |
+
+**No trabalho (código privado):** APIs em ASP.NET Core para indicadores de produção industrial, apps .NET MAUI e WinForms para o chão de fábrica, sistema de refeitório com reconhecimento facial e consulta de preços pela API da SEFAZ.
 
 <br/>
 
